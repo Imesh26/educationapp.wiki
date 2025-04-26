@@ -1,8 +1,8 @@
-## Project Title : 
+## Project Title 
 Education App
 
 ## Purpose
-This application provides students with a centralized mobile platform to access online classes or take online courses, manage their learning schedules, and interact with educational resources.
+This application main purpose is for children who are not financially strong, and it provides students with a centralized mobile platform to access online classes or take online courses, manage their learning schedules, and interact with educational resources.
 
 ## Key Features:
 * User login page and user registration
